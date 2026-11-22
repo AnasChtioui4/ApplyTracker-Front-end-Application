@@ -78,7 +78,7 @@ function TrackPage({
       </div>
 
       <ul className="app-list">
-        {appList.map((app) => {
+        {appList.length ? appList.map((app) => {
           const dateTime = new Date(app.id);
           return (
             <AppListItem
@@ -89,7 +89,10 @@ function TrackPage({
               date={`${dateTime.toLocaleString("en-Us", { month: "short" })} ${dateTime.getDate()}`}
             />
           );
-        })}
+        }) : 
+        <div className="empty">
+          <p>No applications added yet</p>
+        </div> }
       </ul>
     </main>
   );

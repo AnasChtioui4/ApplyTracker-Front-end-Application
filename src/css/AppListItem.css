@@ -63,6 +63,10 @@ li{
         cursor: pointer;
     }
 
+    #next-status:active{
+        background-color: #2f6aff40;
+    }
+
     #dlt-btn{
         width: 25px;
         height: 25px;
